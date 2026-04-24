@@ -1,0 +1,12 @@
+data/uploads/
+data/faiss_index/
+data/structured/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+.venv/
+venv/
+*.whl
+.amazonq/
